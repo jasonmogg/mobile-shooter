@@ -1,5 +1,5 @@
-import GameLoop from './game-loop'
-import RenderLoop from './render-loop'
+import GameLoop from './game-loop.js'
+import RenderLoop from './render-loop.js'
 
 export default class GameEngine {
   #canvas

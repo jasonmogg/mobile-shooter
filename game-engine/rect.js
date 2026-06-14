@@ -1,4 +1,4 @@
-import Shape from './shape'
+import Shape from './shape.js'
 
 export default class Rect extends Shape {
   constructor(x, y, width, height, fillColor, strokeColor) {

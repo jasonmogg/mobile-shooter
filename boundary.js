@@ -1,4 +1,4 @@
-import Rect from './game-engine/rect'
+import Rect from './game-engine/rect.js'
 
 export default class Boundary extends Rect {
   constructor (x, y, width, height) {

@@ -1,4 +1,4 @@
-import MobileShooter from './mobile-shooter'
+import MobileShooter from './mobile-shooter.js'
 
 const body = document.body
 const canvas = document.createElement('canvas')

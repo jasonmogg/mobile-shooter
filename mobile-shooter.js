@@ -1,11 +1,11 @@
-import Boundary from './boundary'
-import Bullet from './bullet'
-import Enemy from './enemy'
-import Floor from './floor'
-import GameEngine from './game-engine/game-engine'
-import Player from './player'
-import PowerUp from './power-up'
-import Text from './game-engine/text'
+import Boundary from './boundary.js'
+import Bullet from './bullet.js'
+import Enemy from './enemy.js'
+import Floor from './floor.js'
+import GameEngine from './game-engine/game-engine.js'
+import Player from './player.js'
+import PowerUp from './power-up.js'
+import Text from './game-engine/text.js'
 
 const UNIT_SIZE = 50
 

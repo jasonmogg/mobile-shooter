@@ -1,4 +1,4 @@
-import GameObject from './game-object'
+import GameObject from './game-object.js'
 
 export default class Sprite extends GameObject {
   #image

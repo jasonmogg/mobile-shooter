@@ -1,4 +1,4 @@
-import Sprite from './game-engine/sprite'
+import Sprite from './game-engine/sprite.js'
 import sprite from './assets/sprites/player.png'
 
 export default class Player extends Sprite {
